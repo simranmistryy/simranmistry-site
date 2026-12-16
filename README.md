@@ -9,6 +9,7 @@ Static site (blush/burgundy "liquid glass" design). No build step — plain HTML
 - `content.html` — Content / media kit
 - `portfolio.html` — Portfolio (events, shoots, notes, playlists, maps, travel)
 - `shop.html` — Shop ("The Archive")
+- `travel/` — The Travel Log (index + one page per country)
 
 Shared runtime + styles: `support.js`, `reveal.js`, `image-slot.js`, `styles.css`, `tokens/`.
 Images live in `assets/` and `uploads/`.
@@ -32,6 +33,14 @@ Platforms & Analytics section lower down — so both share the same `data-stat` 
 **Editorial numbers are NOT auto-managed** — the TikTok and Instagram best-post heroes, FYP %,
 all-time highlight cards, and "Top posts" captions come from native app analytics and are edited
 by hand in `content.html`.
+
+## Travel log
+All travel content lives in `travel/data.js`: one entry per country, each with `maps` (one Google Maps
+list per city, or one for the whole country) and `trips` (every visit, newest first, each with its own
+write-up and photo dump). Photos go in `travel/photos/<country>/`.
+To add a country: add its block to `data.js` and copy `travel/germany.html` to `travel/<slug>.html`,
+changing `data-country`. Map previews are view-only (Leaflet + Esri tiles); pins are `lat`/`lng` per
+saved place and clicking the card opens the real Google Maps list.
 
 ## Deploy
 Hosted on Netlify, connected to this repo — every push auto-deploys. Custom domain: simranmistry.com.
