@@ -1,0 +1,118 @@
+/* Barcelona guide — generated from the Grok guide; edit freely. */
+window.TRAVEL_GUIDES = window.TRAVEL_GUIDES || {};
+window.TRAVEL_GUIDES["barcelona"] = [
+  {
+    id: "eat", title: "Eat",
+    list: '', // optional: a Google Maps list just for this category
+    places: [
+      { name: "Quimet & Quimet", area: "Poble-sec", star: true, note: "Standing-room-only conservas bodega where the shelves are stacked with tins. Order the montaditos: small toasts piled with smoked salmon, sea urchin, caviar or anchovies, plus a vermouth or cava. Tiny, so go at opening or expect to stand outside.", addr: "Carrer del Poeta Cabanyes, 25, 08004 Barcelona", lat: 41.37422, lng: 2.16574 },
+      { name: "Cal Pep", area: "El Born", note: "Classic counter seafood bar where the chefs cook in front of you and recommend dishes instead of handing you a menu. Order the trifásico of fried seafood, razor clams and tuna tartare. Bar seats are first come, first served.", addr: "Plaça de les Olles, 8, 08003 Barcelona", lat: 41.38394, lng: 2.18333 },
+      { name: "Bar Cañete", area: "El Raval", note: "Lively tapas bar with a counter looking into the kitchen, popular with locals and visitors. Seafood, croquetas and Catalan classics. Reservations recommended.", addr: "Carrer de la Unió, 17, 08001 Barcelona", lat: 41.37917, lng: 2.17308 },
+      { name: "Estimar", area: "El Born", note: "Seafood restaurant from El Bulli alum Rafa Zafra, with an open grill kitchen. Creators name razor clams and grilled prawns as standouts. Expensive; book well ahead. Good date-night table.", addr: "Carrer de Sant Antoni dels Sombrerers, 3, 08003 Barcelona", lat: 41.38415, lng: 2.18166 },
+      { name: "Pimentel", area: "El Born", star: true, note: "One of the two most-posted tapas bars in El Born on creator feeds. Order the poached egg with potato parmentier and pork crackling, the croquetas, and the leeks with stracciatella. Reserve ahead. #5 on Corner's Barcelona popular chart.", addr: "Carrer d'en Tarròs, 08003 Barcelona", lat: 41.38636, lng: 2.17939 },
+      { name: "Nardi", area: "El Born", note: "Rowdy seafood tavern styled like a fish-market stall. Sit at the bar: watching the prep is half the fun. Prawn croquetas, scallops, kimchi calamari and an oyster dry martini.", addr: "Carrer dels Carders, 11, 08003 Barcelona", lat: 41.38614, lng: 2.17997 },
+      { name: "Bar Canyí", area: "Sant Antoni", note: "Neighborhood bar with 90s vinyl and an open griddle. Tapas mix traditional and playful: oxtail-kimchi burger, Barceloneta bomba, roast-meat cannelloni. No reservations; sunny terrace upstairs.", addr: "Carrer de Sepúlveda, 107, 08015 Barcelona", lat: 41.38029, lng: 2.15833 },
+      { name: "Disfrutar", area: "Eixample", note: "The big-occasion tasting menu: avant-garde cooking from former El Bulli chefs, playful and theatrical. Book months ahead when reservations open.", addr: "Carrer de Villarroel, 163, 08036 Barcelona", lat: 41.38776, lng: 2.15317 },
+      { name: "Bar del Pla", area: "El Born", note: "Relaxed Catalan tapas bar on the Picasso Museum street, good for sharing plates and wine without a long wait.", addr: "Carrer de Montcada, 2, 08003 Barcelona", lat: 41.38558, lng: 2.18007 },
+      { name: "El Xampanyet", area: "El Born", note: "Century-old tiled bar pouring its own house cava, with anchovies, cured meats and tinned seafood. Loud, packed and standing-room; go early evening.", addr: "Carrer de Montcada, 22, 08003 Barcelona", lat: 41.3845, lng: 2.18174 },
+      { name: "Bar Pinotxo", area: "Sant Antoni", note: "The famous market counter moved from La Boqueria to Mercat de Sant Antoni in late 2023, with the same cooks and stews. Go for breakfast: chickpeas, cap i pota, escalivada with anchovies, and a strong coffee. Mornings only.", addr: "Mercat de Sant Antoni, Carrer del Comte d'Urgell, 1, 08011 Barcelona", lat: 41.37857, lng: 2.16149 },
+      { name: "Bodega Biarritz", area: "Barri Gòtic", note: "Old-school bodega in the Gothic Quarter known for vermouth, anchovies and conservas, hugely reviewed and filmed by food creators.", addr: "Carrer d'en Rull, 08002 Barcelona", lat: 41.37948, lng: 2.17749 },
+      { name: "Bodega 1900", area: "Sant Antoni", note: "Albert Adrià's vermouth bar styled like a 1900s bodega. Order the vermouth, the anchovy montadito and the bikini-style toasted sandwiches.", addr: "Carrer de Tamarit, 91, 08015 Barcelona", lat: 41.37554, lng: 2.15665 },
+      { name: "Cervecería Catalana", area: "Eixample", note: "Busy all-day tapas bar with a long counter and terrace. Try the torrija quemada for dessert. Expect a queue at peak times. #21 on Corner's popular chart.", addr: "Carrer de Mallorca, 236, 08008 Barcelona", lat: 41.3924, lng: 2.1609 },
+      { name: "Bar Bocata", area: "Sant Gervasi", note: "Neighborhood Catalan tapas bar that tops Corner's most-saved Barcelona list (#1). Easy, good-value local dinner.", addr: "Travessera de Gràcia, 86, 08006 Barcelona", lat: 41.39769, lng: 2.15239 },
+      { name: "Fast Eddie's", area: "El Born", note: "Smash burgers and fried chicken made with beef from Mercat de Santa Caterina; often sells out before closing. #3 on Corner's popular chart and filmed by many TikTokers.", addr: "Carrer dels Carders, 6, 08003 Barcelona", lat: 41.38598, lng: 2.17999 },
+      { name: "Sartoria Panatieri", area: "Eixample", star: true, note: "Neapolitan pizzeria ranked #9 in @beli_eats' top 12 pizzerias in the world, based on Beli ratings. Fluffy dough; creators order the spicy chorizo pizza or the stracciatella, pesto and pine nut pizza. Reserve.", addr: "Carrer de Provença, 330, 08037 Barcelona", lat: 41.39718, lng: 2.16491 },
+      { name: "Glug", area: "Eixample", note: "Michelin Bib Gourmand wine bar with 600+ wines, a jukebox and Catalan-Italian sharing plates; Comté cheese buttons are the signature. Book ahead.", addr: "Carrer de París, 08029 Barcelona", lat: 41.38898, lng: 2.1471 },
+      { name: "La Cova Fumada", area: "Barceloneta", note: "Tiny family tavern credited with inventing the bomba, the spicy potato-and-meat ball. Cash-friendly, no-frills, daytime only and closed Sundays.", addr: "Carrer del Baluard, 56, 08003 Barcelona", lat: 41.3793, lng: 2.18919 },
+    ],
+  },
+  {
+    id: "caf-s-and-bakeries", title: "Cafés & bakeries",
+    list: '', // optional: a Google Maps list just for this category
+    places: [
+      { name: "Suculent", area: "El Raval", note: "Modern Catalan bistro on Rambla del Raval from chef Toni Romero, known for market cooking and a good lunch menu.", addr: "Rambla del Raval, 43, 08001 Barcelona", lat: 41.37822, lng: 2.17036 },
+      { name: "Demasié", area: "El Born", note: "Cookie and pastry shop with gooey filled cookies; one of the most-filmed sweet stops in the city on TikTok. Grab a box to go.", addr: "Carrer de la Princesa, 28, 08003 Barcelona", lat: 41.38563, lng: 2.18091 },
+      { name: "Jon Cake", area: "Sant Pere", note: "Basque-style burnt cheesecake specialist with rotating flavors. Lines form on weekends.", addr: "Carrer de Sant Pere Més Baix, 36, 08003 Barcelona", lat: 41.3873, lng: 2.1776 },
+      { name: "Origo Bakery", area: "Gràcia", note: "Sourdough bakery loved for cardamom buns and the viral vanilla twist, with good coffee. #6 on Corner's popular chart.", addr: "Carrer de Milà i Fontanals, 9, 08012 Barcelona", lat: 41.40046, lng: 2.16325 },
+      { name: "Pastisseria Hofmann", area: "Sant Gervasi", note: "Pastry shop from the Hofmann culinary school. Viral for croissants filled with mascarpone or raspberry.", addr: "Avinguda de Pau Casals, 5, 08021 Barcelona", lat: 41.39315, lng: 2.14315 },
+      { name: "La Pastisseria Barcelona", area: "Eixample", note: "Pastry shop whose croissant keeps showing up in TikTok pastry roundups.", addr: "Carrer d'Aragó, 228, 08011 Barcelona", lat: 41.38939, lng: 2.1615 },
+      { name: "Demartini Tiramisú", area: "Sant Pere", note: "Tiny takeaway window devoted to tiramisu, a repeat TikTok hit.", addr: "Carrer de l'Allada-Vermell, 08003 Barcelona", lat: 41.38677, lng: 2.18108 },
+      { name: "Morreig", area: "Gràcia", note: "Bakery known on TikTok for a chocolate croissant shaped like a coconut, made with coconut oil and nuts.", addr: "Carrer de Verdi, 25, 08012 Barcelona", lat: 41.4037, lng: 2.15695 },
+      { name: "La Colmena", area: "Barri Gòtic", note: "Confectionery trading since 1849. Buy an ensaimada, xuixo, coca de llardons or meringue to take away.", addr: "Plaça de l'Àngel, 12, 08002 Barcelona", lat: 41.38379, lng: 2.17823 },
+      { name: "Nømad Coffee", area: "Sant Pere", note: "Specialty coffee roaster in a quiet passage near the Palau de la Música. Flat white or filter, and beans to take home.", addr: "Passatge de Sert, 12, 08003 Barcelona", lat: 41.38891, lng: 2.17717 },
+      { name: "Right Side Coffee Bar", area: "Barri Gòtic", note: "Light-roast specialty coffee bar in the old Jewish quarter, from the roaster formerly known for Satan's Coffee Corner.", addr: "Carrer de l'Arc de Sant Ramon del Call, 11, 08002 Barcelona", lat: 41.38258, lng: 2.17523 },
+      { name: "Billy Brunch", area: "Sant Pere", note: "Brunch favorite for fluffy pancakes and sandwiches; heavily posted by Barcelona brunch creators. Go on a weekday to skip the line.", addr: "Carrer de Jaume Giralt, 53, 08003 Barcelona", lat: 41.3879, lng: 2.17881 },
+      { name: "Circl", area: "Eixample", note: "Creative matcha drinks in a bright, pilates-studio-style space; a popular matcha stop on social feeds.", addr: "Carrer de Balmes, 82, 08008 Barcelona", lat: 41.43253, lng: 2.22175 },
+      { name: "Little Fern", area: "Poblenou", note: "Cozy New Zealand-style brunch café with avocado toast and good coffee, open mornings and early afternoon.", addr: "Carrer de Pere IV, 168, 08005 Barcelona", lat: 41.40237, lng: 2.19752 },
+    ],
+  },
+  {
+    id: "drink", title: "Drink",
+    list: '', // optional: a Google Maps list just for this category
+    places: [
+      { name: "Escribà", area: "Sant Antoni", note: "Historic pastry shop and café from 1906, known for crema catalana and a Modernista storefront.", addr: "Gran Via de les Corts Catalanes, 546, 08011 Barcelona", lat: 41.38294, lng: 2.16039 },
+      { name: "Paradiso", area: "El Born", star: true, note: "World-famous speakeasy entered through a pastrami-bar fridge door, with theatrical cocktails. Filmed by @beli_eats on TikTok. Join the virtual queue or reserve ahead; waits can pass two hours.", addr: "Carrer de Rera Palau (Rere Palau), 4, 08003 Barcelona", lat: 41.38367, lng: 2.1837 },
+      { name: "Monk", area: "El Born", star: true, note: "Speakeasy hidden behind a fake corner shop, with theatrical cocktails, neo-Gothic arches and a back room for dancing. On @wherethefuckdowego's 'dfm guide: barthelona edition'. #14 on Corner's popular chart.", addr: "Carrer dels Abaixadors, 10, 08003 Barcelona", lat: 41.3833, lng: 2.18147 },
+      { name: "The Supermercat", area: "Barri Gòtic", note: "Supermarket-themed speakeasy entered through a vending machine, with a conversation pit in the back and a DJ. Try the spicy coconut margarita. Holds about 20 people. On @wherethefuckdowego's Barcelona dfm guide.", addr: "Carrer Ample, 32, 08002 Barcelona", lat: 41.38384, lng: 2.17451 },
+      { name: "Boca Chica", area: "Eixample", note: "Moody cocktail bar famous for the secret dance floor in its bathroom. Order the spicy margarita; dress code enforced. On both of @wherethefuckdowego's Barcelona posts.", addr: "Passatge de la Concepció, 10, 08008 Barcelona", lat: 41.39456, lng: 2.16 },
+      { name: "Apriori", area: "Sant Gervasi", note: "Dinner-to-disco spot: tapas upstairs (oxtail cannelloni, croquetas de chuletón), then DJs in the basement after midnight. On @wherethefuckdowego's Barcelona dfm guide. Book ahead.", addr: "Carrer de la Granada del Penedès, 19, 08006 Barcelona", lat: 41.39671, lng: 2.15244 },
+      { name: "Twenties", area: "Eixample", note: "Club in a room that opened in 1986, now a young, dressed-up crowd. On @wherethefuckdowego's Barcelona dfm guide.", addr: "Carrer del Rosselló, 208, 08008 Barcelona", lat: 41.39362, lng: 2.15795 },
+      { name: "Les Enfants Brillants", area: "El Raval", note: "Underground club with a busy December line-up of house and electronic nights. On @wherethefuckdowego's Barcelona dfm guide.", addr: "Carrer de Guàrdia, 3, 08001 Barcelona", lat: 41.37805, lng: 2.17368 },
+      { name: "Mad Radio", area: "Sant Pere", note: "Pizza, vinyl and DJs until late; the record shop sits at the back. On @wherethefuckdowego's Barcelona dance-party post. Better late than as a dinner reservation.", addr: "Carrer de Sant Pere Més Alt, 31, 08003 Barcelona", lat: 41.38842, lng: 2.17652 },
+      { name: "Casa Figari", area: "Gràcia", note: "Jazz bar in Gràcia, #4 on Corner's most-saved Barcelona places. On @wherethefuckdowego's Barcelona dance-party post.", addr: "Carrer del Torrent de l'Olla, 141, 08012 Barcelona", lat: 41.40354, lng: 2.15556 },
+      { name: "Feroz", area: "Sant Gervasi", note: "Dress-up restaurant that turns into a party with DJs; octopus, tapas and rice dishes. On @wherethefuckdowego's Barcelona dance-party post. Reserve.", addr: "Carrer de Tuset, 27, 08006 Barcelona", lat: 41.39653, lng: 2.15087 },
+      { name: "Negro Rojo", area: "Les Corts / Sant Gervasi", note: "Japanese restaurant that turns into one of the city's cool late-night clubs. On @wherethefuckdowego's Barcelona dance-party post.", addr: "Carrer d'Agustina Saragossa, 08021 Barcelona", lat: 41.3913, lng: 2.13452 },
+      { name: "Sandwich Club", area: "Eixample", note: "Sandwich spot on Bailèn listed on @wherethefuckdowego's Barcelona dance-party post.", addr: "Carrer de Bailèn, 108, 08009 Barcelona", lat: 41.39728, lng: 2.17032 },
+      { name: "Bar Brutal", area: "El Born", note: "Natural wine bar (Can Cisa) with creative small plates, busy and local. Go early for a seat.", addr: "Carrer de la Princesa, 14, 08003 Barcelona", lat: 41.38485, lng: 2.17992 },
+      { name: "Sips", area: "Eixample", note: "Cocktail bar that has ranked near the top of the World's 50 Best Bars, with playful drinks and a separate speakeasy room. Reserve.", addr: "Carrer de Muntaner, 108, 08036 Barcelona", lat: 41.38883, lng: 2.15668 },
+      { name: "Two Schmucks", area: "El Raval", note: "Fun, irreverent cocktail bar from the team behind Sips, with a loud playlist and a packed room.", addr: "Carrer de Joaquín Costa, 52, 08001 Barcelona", lat: 41.38316, lng: 2.16519 },
+      { name: "Dry Martini", area: "Eixample", note: "Old-school cocktail bar famous for martinis mixed at the table, with a jacket-and-jazz feel.", addr: "Carrer d'Aribau, 162-166, 08036 Barcelona", lat: 41.39361, lng: 2.15244 },
+      { name: "Can Paixano (La Xampanyeria)", area: "El Born", note: "Standing-only cava bar pouring cheap pink cava with cured sausage sandwiches. Loud, local and cash-friendly. Closed Sundays and Mondays.", addr: "Carrer de la Reina Cristina, 7, 08003 Barcelona", lat: 41.38178, lng: 2.18343 },
+    ],
+  },
+  {
+    id: "vintage-and-resale", title: "Vintage & resale",
+    list: '', // optional: a Google Maps list just for this category
+    places: [
+      { name: "Oblicuo Hi-Fi", area: "Gràcia", note: "Hi-fi listening bar with a cool crowd; good for a date on weekdays or a stop before clubs. #22 on Corner's popular chart.", addr: "Carrer de la Riera de Sant Miquel, 59, 08006 Barcelona", lat: 41.39849, lng: 2.15501 },
+      { name: "La Petite Parade Vintage Market", area: "El Born", star: true, note: "Weekend vintage market from the former La Petite Parade shop: Y2K, 80s and 90s pieces, upcycled clothes and a big bag selection, from about €5–10. Open Friday to Sunday, 12–8:30 PM. The most-filmed vintage stop on TikTok.", addr: "Carrer de Corretger, 5, 08003 Barcelona", lat: 41.38608, lng: 2.18167 },
+      { name: "Vintage Subdued", area: "Eixample", note: "Retro discount thrift store near Passeig de Gràcia. #24 on Corner's Barcelona popular chart and a TikTok thrift favorite.", addr: "Carrer de Provença, 268, 08008 Barcelona", lat: 41.39323, lng: 2.15967 },
+      { name: "Humana Vintage", area: "El Raval", note: "Charity thrift chain with frequent sales; the cheapest way to dig for vintage. Several branches around the old town.", addr: "Carrer de l'Hospital, 91, 08001 Barcelona", lat: 41.38015, lng: 2.16967 },
+      { name: "Mahalo Vintage", area: "Barri Gòtic", note: "Well-curated 70s to Y2K vintage, especially sportswear, basketball jerseys, denim and Hawaiian shirts. Pricier than thrift stores.", addr: "Carrer Comtal, 13, 08002 Barcelona", lat: 41.38654, lng: 2.17328 },
+      { name: "Le Swing Vintage", area: "Barri Gòtic", note: "Designer second-hand boutique with Gucci, Versace, Burberry and Jil Sander. Calm and uncrowded; ring the bell to enter. Closed Sundays.", addr: "Carrer dels Lledó, 4-6, 08002 Barcelona", lat: 41.38209, lng: 2.16517 },
+      { name: "Lullaby Vintage", area: "El Raval", note: "Small shop on the city's vintage street, sorted by decade from the 1920s to the 2000s, with a big vintage costume jewellery collection at fair prices. Closed Sunday and Monday.", addr: "Carrer de la Riera Baixa, 22, 08001 Barcelona", lat: 41.3804, lng: 2.16795 },
+      { name: "La Principal Retro & Co", area: "El Raval", note: "Retro and vintage sportswear from the 70s to 90s, plus young designers and its own limited-edition label. Open Sundays too.", addr: "Carrer d'Elisabets, 3, 08001 Barcelona", lat: 41.38364, lng: 2.16911 },
+      { name: "L'Arca", area: "Barri Gòtic", note: "Vintage institution since 1975 inside a stone arch from the 16th century: antique dresses, kimonos, lace, bags and bridal vintage.", addr: "Carrer dels Banys Nous, 20, 08002 Barcelona", lat: 41.3829, lng: 2.17459 },
+      { name: "Cotton Vintage", area: "Eixample", note: "Luxury second-hand in the Paris dépôt-vente style: past-season designer clothes and accessories on consignment below retail.", addr: "Carrer d'Enric Granados, 26, 08008 Barcelona", lat: 41.43098, lng: 2.22457 },
+    ],
+  },
+  {
+    id: "shopping-and-design", title: "Shopping & design",
+    list: '', // optional: a Google Maps list just for this category
+    places: [
+      { name: "Flamingos Vintage", area: "El Raval", note: "Vintage by the kilo near the top of Carrer dels Tallers, good for budget digging.", addr: "Carrer dels Tallers, 68, 08001 Barcelona", lat: 41.38502, lng: 2.16643 },
+      { name: "Gimaguas", area: "Eixample", note: "Barcelona label with artsy, offbeat silhouettes; a favorite on fashion TikTok.", addr: "Carrer del Rosselló, 230, 08008 Barcelona", lat: 41.39507, lng: 2.15984 },
+      { name: "ALOHAS", area: "Eixample", note: "Barcelona shoe brand known for boots, loafers and sneakers with a vintage feel.", addr: "Rambla de Catalunya, 113, 08008 Barcelona", lat: 41.39394, lng: 2.15926 },
+      { name: "Palo Alto Market", area: "Poblenou", note: "Weekend market in a garden with local designers, vintage stalls, food trucks and DJs. Ticketed on market weekends.", addr: "Carrer dels Pellaires, 30, 08019 Barcelona", lat: 41.40451, lng: 2.21024 },
+      { name: "Mercat dels Encants", area: "Glòries", note: "Barcelona's big flea market under a mirrored canopy: antiques, second-hand clothes and odd finds. Open Monday, Wednesday, Friday and Saturday. #19 on Corner's popular chart.", addr: "Carrer dels Castillejos, 158, 08013 Barcelona", lat: 41.40095, lng: 2.18623 },
+      { name: "Mercat de Santa Caterina", area: "Sant Pere", note: "Neighborhood food market with a wavy mosaic roof, less crowded than La Boqueria. Good for produce, seafood and a counter lunch.", addr: "Avinguda de Francesc Cambó, 16, 08003 Barcelona", lat: 41.38636, lng: 2.17816 },
+      { name: "The Room", area: "Barri Gòtic", note: "Concept store with a barber upstairs, stocking independent brands and archive pieces.", addr: "Carrer del Duc, 5, 08002 Barcelona", lat: 41.38404, lng: 2.17342 },
+    ],
+  },
+  {
+    id: "worth-the-detour", title: "Worth the detour",
+    list: '', // optional: a Google Maps list just for this category
+    places: [
+      { name: "La Central del Raval", area: "El Raval", note: "Bookshop café inside a former convent, good for design, art and photography books.", addr: "Carrer d'Elisabets, 6, 08001 Barcelona", lat: 41.38361, lng: 2.16889 },
+      { name: "Basílica de la Sagrada Família", area: "Eixample", note: "Gaudí's unfinished basilica. Tickets are timed and sell out, so book online ahead; a creator who tried the day before found none left.", addr: "Carrer de Mallorca, 401, 08013 Barcelona", lat: 41.40319, lng: 2.17482 },
+      { name: "Park Güell", area: "Gràcia", note: "Gaudí's mosaic park on the hill. Entry to the monumental zone is timed, so book a slot.", addr: "Carrer d'Olot, 08024 Barcelona", lat: 41.41354, lng: 2.15332 },
+      { name: "Casa Batlló", area: "Eixample", note: "Gaudí's dragon-scaled house on Passeig de Gràcia. Evening visits with a rooftop concert run in season.", addr: "Passeig de Gràcia, 43, 08007 Barcelona", lat: 41.39154, lng: 2.1647 },
+      { name: "Bunkers del Carmel", area: "El Carmel", note: "Old anti-aircraft battery on a hilltop with the best 360° view over the city. Go for sunset and bring a drink.", addr: "Turó de la Rovira, 08032 Barcelona", lat: 41.41969, lng: 2.15958 },
+      { name: "Palau de la Música Catalana", area: "Sant Pere", note: "Modernista concert hall with a stained-glass skylight. Visit on a guided tour or book a concert.", addr: "Carrer del Palau de la Música, 4-6, 08003 Barcelona", lat: 41.38758, lng: 2.17523 },
+      { name: "Fundació Joan Miró", area: "Montjuïc", note: "Miró's own museum on Montjuïc, with terraces and city views. Closed Mondays.", addr: "Parc de Montjuïc, 08038 Barcelona", lat: 41.36877, lng: 2.16304 },
+      { name: "Pavelló Mies van der Rohe", area: "Montjuïc", note: "Mies van der Rohe's 1929 pavilion of marble, glass and water, still strikingly modern.", addr: "Avinguda de Francesc Ferrer i Guàrdia, 7, 08038 Barcelona", lat: 41.37056, lng: 2.14996 },
+      { name: "Recinte Modernista de Sant Pau", area: "Guinardó", note: "Former hospital by Domènech i Montaner, a colorful Modernista complex and UNESCO site, a short walk from Sagrada Família.", addr: "Carrer de Sant Antoni Maria Claret, 167, 08025 Barcelona", lat: 41.41167, lng: 2.17464 },
+      { name: "Montserrat", area: "Montserrat (day trip)", note: "Mountain monastery about an hour from the city by train and rack railway or cable car, with hiking trails and the Escolania boys' choir.", addr: "Montserrat, 08199 Monistrol de Montserrat" },
+    ],
+  },
+];

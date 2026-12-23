@@ -173,7 +173,15 @@
         pins.filter((p) => !p.mine).forEach((p) => L.marker([p.lat, p.lng], { icon: icon('next'), interactive: false }).addTo(map));
         pins.filter((p) => p.mine).forEach((p) => L.marker([p.lat, p.lng], { icon: icon(''), interactive: false }).addTo(map));
         // Frame the places I've been; far-flung "next time" pins can sit off the edge.
-        const core = (pins.some((p) => p.mine) ? pins.filter((p) => p.mine) : pins).map((p) => [p.lat, p.lng]);
+        let core = (pins.some((p) => p.mine) ? pins.filter((p) => p.mine) : pins).map((p) => [p.lat, p.lng]);
+        // Ignore stray far-off pins when framing: keep those within 3× the typical distance from the middle.
+        if (core.length > 4) {
+          const mid = (i) => core.map((c) => c[i]).sort((x, y) => x - y)[core.length >> 1];
+          const m0 = mid(0), m1 = mid(1), dist = (c) => Math.hypot(c[0] - m0, (c[1] - m1) * Math.cos(m0 * Math.PI / 180));
+          const typical = core.map(dist).sort((x, y) => x - y)[core.length >> 1];
+          const kept = core.filter((c) => dist(c) <= Math.max(typical * 3, 0.02));
+          if (kept.length >= 3) core = kept;
+        }
         if (core.length > 1) map.fitBounds(core, { padding: [48, 48], maxZoom: 15 });
         else map.setView(core[0], 14);
       } else {

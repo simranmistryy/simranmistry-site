@@ -1,0 +1,100 @@
+/* Phuket guide — generated from the Grok guide; edit freely. */
+window.TRAVEL_GUIDES = window.TRAVEL_GUIDES || {};
+window.TRAVEL_GUIDES["phuket"] = [
+  {
+    id: "eat", title: "Eat",
+    list: '', // optional: a Google Maps list just for this category
+    places: [
+      { name: "One Chun Cafe & Restaurant", area: "", star: true, note: "Phuket home-style cooking in a cluttered heritage shophouse of old radios and clocks. MICHELIN Bib Gourmand 2026. Order the yellow crab curry with rice noodles and the moo hong (braised pork belly). Cash only, and expect a wait.", addr: "48/1 Thep Krasattri Rd, Talat Yai, Phuket Old Town, Phuket 83000" },
+      { name: "Raya Restaurant", area: "", note: "Phuket and southern Thai food since 1994, served in a 100-year-old Sino-Portuguese mansion. Best known for its crab curry and moo hong.", addr: "Dibuk Rd, Talat Nuea, Phuket Old Town, Phuket 83000", lat: 7.60882, lng: 98.3675 },
+      { name: "Chuan Chim", area: "", note: "Family-run shophouse cooking Thai food for decades; MICHELIN Bib Gourmand. A local food creator calls it the best affordable street-food restaurant in Phuket and recommends the stir-fried sea bass with tofu and the prawn tom yum.", addr: "Montri Rd, Talat Yai, Phuket Old Town, Phuket 83000" },
+      { name: "Tu Kab Khao", area: "", note: "Southern Thai and Phuket Baba dishes in a restored building. A local creator's favourite fusion restaurant, with a crab and walnut rocket salad and spaghetti with shrimp paste and moo hong. Open 11:00–21:00.", addr: "Phang Nga Rd, Talat Nuea, Phuket Old Town, Phuket 83000", lat: 7.88369, lng: 98.3882 },
+      { name: "Kopitiam by Wilai", area: "", note: "Hokkien noodles, dim sum and braised pork in a restored shophouse that doubles as an old-school coffee shop. Order a kopi-O or a butterfly-pea drink. Open Mon–Sat 11:00–22:00.", addr: "Thalang Rd, Talat Nuea, Phuket Old Town, Phuket 83000", lat: 7.88478, lng: 98.38808 },
+      { name: "Mee Ton Poe", area: "", note: "Long-running Old Town institution for mee Hokkien, the thick yellow noodles stir-fried with pork, seafood and greens. Open daily 9:30am–6:30pm.", addr: "Phuket Rd, Phuket Old Town, Phuket 83000", lat: 7.88422, lng: 98.39083 },
+      { name: "O Cha Rot", area: "", note: "Beef-ball noodle shop and a breakfast stop on the Old Town food trail.", addr: "Yaowarat Rd, Talat Nuea, Phuket Old Town, Phuket 83000", lat: 7.88565, lng: 98.38769 },
+      { name: "Aroon Po Chana", area: "", note: "Halal roti shop known for sweet, savoury and charcoal roti with small bowls of curry, plus cha-chuk, a frothy tea-coffee blend. Breakfast only, so go early.", addr: "124 Thalang Rd, Phuket Old Town, Phuket 83000", lat: 7.88456, lng: 98.39207 },
+      { name: "Roti Chaofa", area: "", note: "Thai Muslim roti shop since the 1980s with a MICHELIN Bib Gourmand. Crispy roti with goat, beef or chicken curry, Thai biryani and fried chicken. Popular dishes sell out early; order fried chicken first.", addr: "44 Chaofa Rd (East Chaofa Rd), Talat Nuea, Phuket Town, Phuket 83000", lat: 7.87825, lng: 98.38055 },
+      { name: "Boonrat Dim Sum", area: "", note: "Early dim sum shop, serving roughly 6–10am. A local creator calls it their favourite dim sum in Phuket for the choice and prices.", addr: "Bangkok Soi 2, Talat Nuea, Phuket Town, Phuket 83000", lat: 7.8823, lng: 98.38712 },
+      { name: "Lock Tien Food Court", area: "", note: "Open-air food court where a few vendors share tables: Hokkien mee from one stall, o-aew (Phuket's jelly shaved ice) from another. Mostly local crowd; go before 1pm. Open 6:30–17:00, closed Tuesdays.", addr: "40 Dibuk Rd, Talat Nuea, Phuket Old Town, Phuket 83000" },
+      { name: "Suay Restaurant (Phuket Town)", area: "", note: "New-wave southern Thai: traditional recipes refined for presentation. The tom kha and massaman are the picks. Also has a Cherngtalay branch near Bang Tao.", addr: "Takua Pa Rd, Talat Nuea, Phuket Town, Phuket 83000", lat: 7.88094, lng: 98.38832 },
+      { name: "Mor Mu Dong", area: "", note: "Southern Thai food; MICHELIN Bib Gourmand 2026. Open daily 10:00–21:00.", addr: "Mueang Thong–Khao Khad Rd, Wichit, Phuket", lat: 7.84314, lng: 98.37199 },
+      { name: "Bucha Gallery & Restaurant", area: "", note: "Restaurant and art gallery with grandmother's recipes done right: crab curry, lamb and red-sauce chicken thighs, with coconut rice. Good for a smarter dinner. In the MICHELIN Guide.", addr: "156 Chao Fa Rd, Chalong, Phuket 83230", lat: 7.82606, lng: 98.34048 },
+      { name: "Rawai Seafood Market", area: "", note: "Seafood stalls line one side of the lane and restaurants sit opposite. Pick prawns, fish, crab or squid, then have a restaurant cook it for a fee.", addr: "Wiset Rd, near Rawai Pier, Rawai, Phuket 83130", lat: 7.77572, lng: 98.3288 },
+      { name: "Mook Manee", area: "", note: "Big seafood restaurant between Rawai Pier and the seafood market. In the MICHELIN Guide. Open 11:30–22:00.", addr: "1120 Wiset Rd, Rawai, Phuket 83130", lat: 7.77563, lng: 98.32856 },
+      { name: "Baan Rim Pa", area: "", note: "Long-running Thai restaurant on the Kalim cliffs, just north of Patong, with ocean views. A special dinner; book ahead.", addr: "249/4 Prabaramee Rd, Kalim, Patong, Phuket 83150", lat: 7.9167, lng: 98.28385 },
+      { name: "On the Rock", area: "", note: "Seafood restaurant built into the rocks on the Kata–Karon headland, with sweeping sea views.", addr: "Prachanukroh Rd, Kata–Karon headland, Karon, Phuket", lat: 7.82915, lng: 98.29381 },
+      { name: "PRU", area: "", note: "Phuket's only MICHELIN-starred restaurant, in a pavilion over a lagoon at Trisara in the north, cooking with produce from its own farm. Tasting menu; reserve weeks ahead in high season.", addr: "Trisara, 60/1 Srisoonthorn Rd, Choeng Thale, Phuket 83110", lat: 8.03841, lng: 98.27655 },
+    ],
+  },
+  {
+    id: "caf-s-and-bakeries", title: "Cafés & bakeries",
+    list: '', // optional: a Google Maps list just for this category
+    places: [
+      { name: "Drop Espresso Grand Old Town", area: "", star: true, note: "@phuketist calls it one of the best coffee and brunch spots in Phuket Town. Must-try: the Dirty Tao Sor, espresso with sesame milk inspired by a Phuket dessert, plus homemade bakery.", addr: "Phuket Old Town, Phuket", lat: 7.88478, lng: 98.38922 },
+      { name: "The Neighbors Cafe", area: "", note: "Tiny Hokkien-style breakfast room with only a handful of tables: croffles, mushroom eggs benedict, Thai tea espresso and coconut latte. Open 7:30am–6pm; go around 9:30am for an easy table.", addr: "93 Phang Nga Rd, Talat Yai, Phuket Old Town, Phuket 83000", lat: 7.88373, lng: 98.38992 },
+      { name: "Bookhemian Store and Cafe", area: "", note: "Bookshop-café on Thalang Road, an easy coffee stop while walking the Old Town.", addr: "Thalang Rd, Talat Nuea, Phuket Old Town, Phuket 83000", lat: 7.88483, lng: 98.38896 },
+      { name: "ROÔF pudding & cafe", area: "", note: "Minimalist dessert café in a renovated shophouse with bright white interiors and an indoor tree. Known for puddings and cakes, plus coffee and light meals.", addr: "Yaowarat Rd, Talat Nuea, Phuket Old Town, Phuket 83000", lat: 7.88451, lng: 98.38747 },
+      { name: "Ryn Tearoom", area: "", note: "Small, unhurried matcha and slow-drop coffee tearoom where drinks come in ceremonial bowls.", addr: "8 Krabi Rd, Talat Nuea, Phuket Old Town, Phuket 83000" },
+      { name: "Mai Nam Shophouse - Plants & Coffee", area: "", note: "Plant-filled café for a slow morning; specialty coffee with tiramisu in several flavours.", addr: "16 Krabi Rd, Talat Nuea, Phuket Old Town, Phuket 83000" },
+      { name: "Torry's Ice Cream", area: "", note: "Ice cream shop on the Old Town's prettiest lane, with Thai flavours like torch ginger sorbet and black glutinous rice. Each order comes with a souvenir bowl.", addr: "16 Soi Romanee, Talat Yai, Phuket Old Town, Phuket 83000", lat: 7.88546, lng: 98.38925 },
+      { name: "Kor Ra Kang Phuket Old Town", area: "", note: "Pink floral café where walls, ceilings and stairs are all photo spots.", addr: "11 Thalang Rd, Talat Yai, Phuket Old Town, Phuket 83000" },
+      { name: "Matchoya Phuket", area: "", note: "Viral matcha spot at Blue Tree, a few minutes from Bang Tao, using ceremonial matcha from Uji. Known for its aesthetic matcha can; customise with mango or other flavours. Open 8:00–18:00.", addr: "Blue Tree, 4/2 Srisoonthorn Rd, Si Sunthon, Thalang, Phuket 83110", lat: 7.98982, lng: 98.31991 },
+      { name: "Sugar Goat", area: "", note: "Dog-friendly café and bakery on Boat Avenue with shakshuka, French toast, Nutella pancakes and pastries in a plant-filled space. Mornings fill up.", addr: "Boat Avenue, 49 Bandon–Cherngtalay Rd, Choeng Thale, Bang Tao, Phuket" },
+      { name: "Cannelle Kata - Bakery & Co.", area: "", note: "Hilltop café and bakery above Kata Noi with sea views, pastries, shakshuka and cinnamon lattes, plus a co-working setup with wifi.", addr: "228/4-5 Soi Khok Tanod Rd, Karon, Phuket" },
+      { name: "Summore Day Cafe", area: "", note: "Hillside café-restaurant on the road up to Promthep Cape, with terraced gardens, coffee, brunch and sunset views over the cape. First on @phuket.explores' list of view cafés.", addr: "Wiset Rd, near Promthep Cape, Rawai, Phuket 83130", lat: 7.76513, lng: 98.30605 },
+      { name: "Tarzan Seaside Cafe", area: "", note: "Open-air hilltop café above Cape Panwa with sweeping ocean views and a good sunset seat; friendly dogs wander between tables.", addr: "Cape Panwa, Wichit, Phuket", lat: 7.79978, lng: 98.40841 },
+      { name: "Ma Doo Bua Cafe", area: "", note: "Café built around a lotus pond, made for photo shoots. Order the tom yum soda and mango sticky rice; arrive early, as photo slots fill fast.", addr: "310/51 Moo 1 Bandon–Cherngtalay Rd, Thep Krasattri, Thalang, Phuket", lat: 8.02193, lng: 98.32861 },
+    ],
+  },
+  {
+    id: "beach-clubs-and-drink", title: "Beach clubs & drink",
+    list: '', // optional: a Google Maps list just for this category
+    places: [
+      { name: "shhh. Phuket", area: "", star: true, note: "Secret cocktail bar behind a key-covered door; head upstairs past the curtain. Signature drinks are listed by number, like N.013, a cocoa-husk and jackfruit tribute to Phuket. Open daily 6:30pm–midnight.", addr: "12 Thalang Rd, Talat Yai, Phuket Old Town, Phuket 83000" },
+      { name: "Café del Mar Phuket", area: "", star: true, note: "The island's best-known party beach club, with big-name DJs, a long pool and sunset views over Kamala Bay. Book a day bed for weekends and event nights. Opens from 11:00.", addr: "Kamala Beach, Kamala, Phuket", lat: 7.96209, lng: 98.28432 },
+      { name: "Catch Beach Club", area: "", note: "One of Phuket's original beach clubs, now on Bang Tao after moving from Surin. Polished service, a good restaurant and a kids club. Opens from 07:30 for breakfast.", addr: "202/88 Bang Tao Beach, Choeng Thale, Phuket 83110", lat: 7.98858, lng: 98.28918 },
+      { name: "RAVA Beach Club", area: "", note: "Large new club on the Laguna stretch of Bang Tao, with three pools along a long beachfront. Opens from 10:00.", addr: "Laguna, Bang Tao Beach, Choeng Thale, Phuket" },
+      { name: "XANA Beach Club", area: "", note: "Resort beach club at Angsana Laguna with a big pool and a relaxed, family-friendly feel; moderate prices for a beach club. Opens from 10:00.", addr: "Angsana Laguna, Bang Tao Beach, Choeng Thale, Phuket", lat: 8.00562, lng: 98.29315 },
+      { name: "Barra Cuda Beach Club", area: "", note: "Patong's best-rated pool party venue, with DJs and a younger crowd in the afternoon and evening.", addr: "Thaweewong (Beach) Rd, Patong, Phuket" },
+      { name: "Yona Beach Club", area: "", note: "Floating club anchored offshore, reached by boat from Royal Phuket Marina. Book a package that includes the transfer; check sea conditions May–October.", addr: "Royal Phuket Marina, 63/102 Koh Kaew, Phuket 83000" },
+      { name: "Ska Bar", area: "", note: "Treehouse-style bar on the rocks at the south end of Kata, with reggae and a sunset view. Open 10:00–22:00.", addr: "South end of Kata Beach, Kata, Phuket", lat: 7.81383, lng: 98.29828 },
+      { name: "Dibuk House", area: "", note: "Old Town cocktail favourite, now on Yaowarat Road after almost a decade on Dibuk Road. Strong on gin and creative signatures. Open 6:30pm–1am.", addr: "10 Yaowarat Rd, Phuket Old Town, Phuket 83000", lat: 7.88648, lng: 98.38767 },
+      { name: "Coolies Club", area: "", note: "Theatrical Sino-colonial cocktail bar on Soi Romanee with drag shows and craft drinks.", addr: "11 Soi Romanee, Talat Yai, Phuket Old Town, Phuket 83000" },
+      { name: "Bebop Live Music Bar", area: "", note: "Jazz, soul and blues bar run by guitarist Boy Navio, with velvet curtains and a grand piano. Live music from about 8pm. Open Mon–Fri 6pm–midnight, Sat–Sun 3pm–midnight.", addr: "2nd floor, VELA Phuket Old Town, 20–24 Yaowarat Rd, Phuket Town, Phuket 83000" },
+      { name: "The Loof", area: "", note: "Hidden rooftop over the Old Town; it shares an entrance with Elle Cafe, then take the stairs up. Arrive at opening for the best sunset seats. Open 17:30–23:30, closed Mondays.", addr: "110 Thalang Rd, Phuket Old Town, Phuket 83000", lat: 7.88456, lng: 98.39207 },
+      { name: "Baba Nest", area: "", note: "Deck surrounded by an infinity pool on the highest point of Cape Panwa, a top sunset spot. Book well ahead. Open 17:00–22:00.", addr: "Sri Panwa, Cape Panwa, Wichit, Phuket", lat: 7.80122, lng: 98.41135 },
+      { name: "Sipping Tiger", area: "", note: "Moody cocktail bar that feels like a private members' club, with Thai botanicals from its own herb garden. Try Leaf & Brine. Open daily 5pm–1am.", addr: "InterContinental Phuket Resort, Kamala Beach, Phuket" },
+    ],
+  },
+  {
+    id: "shopping-and-markets", title: "Shopping & markets",
+    list: '', // optional: a Google Maps list just for this category
+    places: [
+      { name: "Lard Yai Sunday Walking Street", area: "", star: true, note: "Every Sunday, Thalang Road closes to traffic for the Old Town walking street: satay, Hokkien noodles, mango sticky rice, crafts and batik, with live music by the Golden Dragon monument. About 4–10pm; arrive around 4:30pm.", addr: "Thalang Rd, Phuket Old Town, Phuket 83000", lat: 7.88456, lng: 98.39207 },
+      { name: "Soi Romanee", area: "", star: true, note: "The Old Town's most photographed lane, every shophouse a different pastel colour. Come early in the morning to have it to yourself; Torry's Ice Cream and Coolies Club are on it.", addr: "Soi Romanee, off Thalang Rd, Phuket Old Town, Phuket 83000" },
+      { name: "Chillva Market", area: "", note: "Trendy night market of colourful shipping containers with food, fashion and live music, and a young local crowd. Monday to Saturday evenings, about 5–11pm; closed Sundays.", addr: "141/2 Yaowarat Rd, Phuket Town, Phuket 83000", lat: 7.88648, lng: 98.38767 },
+      { name: "Naka Weekend Market", area: "", note: "The island's biggest weekend night bazaar: clothes, shoes, bags, a second-hand section and lots of cheap food. Saturday and Sunday evenings, about 4–10pm.", addr: "Wirat Hong Yok Rd, Wichit, Phuket Town, Phuket" },
+      { name: "Indy Market (Lard Ploy Khong)", area: "", note: "Phuket's first night market and still the quieter, independent one: a single lane beside Limelight with live local music. Wednesday to Friday, about 4–10pm.", addr: "Limelight Avenue, off Dibuk Rd, Phuket Old Town, Phuket 83000", lat: 7.88668, lng: 98.39153 },
+      { name: "Porto de Phuket", area: "", note: "Breezy open-air lifestyle centre near Bang Tao with cafés, restaurants and boutiques. @phuketist features it as a foodie destination (Hummus Heads, Taco Loco and more).", addr: "Bandon–Cherngtalay Rd, Choeng Thale, Bang Tao, Phuket 83110", lat: 7.99183, lng: 98.30531 },
+      { name: "Boat Avenue", area: "", note: "Lifestyle street near Bang Tao with cafés, restaurants and bars, including Sugar Goat and AJA Bistro & Bar.", addr: "Boat Avenue, Choeng Thale, Bang Tao, Phuket 83110", lat: 7.99674, lng: 98.30208 },
+    ],
+  },
+  {
+    id: "beaches-and-worth-the-detour", title: "Beaches & worth the detour",
+    list: '', // optional: a Google Maps list just for this category
+    places: [
+      { name: "Banana Beach", area: "", star: true, note: "Small, pretty cove reached by a steep but manageable path. No entry fee and few people; no sunbed rentals, but natural shade and a couple of small drink spots.", addr: "Choeng Thale, Thalang, Phuket", lat: 8.04191, lng: 98.27643 },
+      { name: "Promthep Cape", area: "", star: true, note: "Phuket's most famous sunset spot, at the southern tip of the island.", addr: "Wiset Rd, Rawai, Phuket 83130", lat: 7.76382, lng: 98.30977 },
+      { name: "Karon Viewpoint", area: "", note: "The classic three-bay view over Kata Noi, Kata and Karon.", addr: "Route 4233, between Kata Noi and Nai Harn, Phuket", lat: 7.79725, lng: 98.30218 },
+      { name: "Windmill Viewpoint", area: "", note: "Viewpoint on the road between Nai Harn and Promthep Cape, good for sunset.", addr: "Wiset Rd, Nai Harn, Rawai, Phuket", lat: 7.76965, lng: 98.30628 },
+      { name: "Black Rock Viewpoint", area: "", note: "Rocky viewpoint on the headland south of Nai Harn.", addr: "Soi Laem Mum Nai, Karon, Phuket", lat: 7.78299, lng: 98.29758 },
+      { name: "Big Buddha Phuket", area: "", note: "45 m white Buddha on the hill between Chalong and Kata with panoramic island views. @phuket.explores noted it was temporarily closed in May 2025 but the viewpoint was still visitable.", addr: "Soi Yod Senah 1, Karon, Phuket 83100", lat: 7.82774, lng: 98.31281 },
+      { name: "Freedom Beach", area: "", note: "Quiet beach with turquoise water and powdery sand, south of Patong.", addr: "Karon, Phuket", lat: 7.87483, lng: 98.27556 },
+      { name: "Nai Harn Beach", area: "", note: "Local favourite with soft sand and a lake behind it, quieter than the big west-coast beaches. Swimming is advised against May–October.", addr: "Rawai, Phuket", lat: 7.77571, lng: 98.30582 },
+      { name: "Laem Singh Beach", area: "", note: "Small bay between Surin and Kamala, on @phuketist's top beaches list.", addr: "Between Surin and Kamala, Phuket" },
+      { name: "Naithon Beach", area: "", note: "Calm, less-developed beach in the north-west, on @phuketist's top beaches list.", addr: "Sakhu, Thalang, Phuket", lat: 8.06343, lng: 98.27647 },
+      { name: "Khao Rang Viewpoint", area: "", note: "Free viewpoint on the hill north of Phuket Town, good for sunset or night views over the town.", addr: "Rang Hill, Ratsada, Phuket Town, Phuket", lat: 7.89238, lng: 98.38019 },
+      { name: "Thai Hua Museum", area: "", note: "Museum in a grand former Chinese-language school telling the story of Phuket's Chinese immigrants. Entry 200 THB as of Oct 2026; closed Mondays. Open 9:00–17:00.", addr: "Krabi Rd, Talat Nuea, Phuket Old Town, Phuket 83000", lat: 7.88561, lng: 98.38687 },
+    ],
+  },
+];

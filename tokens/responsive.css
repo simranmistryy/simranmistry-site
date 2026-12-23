@@ -41,6 +41,10 @@ img, video { max-width: 100%; }
   /* Collapse every multi-column grid to a single column */
   [style*="grid-template-columns"] { grid-template-columns: 1fr !important; }
 
+  /* …except the travel grid, which stays 2-up so 14 cities don't become one long column */
+  #travel [style*="grid-template-columns: repeat(4"] { grid-template-columns: 1fr 1fr !important; gap: 12px !important; }
+  #travel [style*="grid-template-columns: repeat(4"] [style*="border-radius: 999px"] { left: 10px !important; right: 10px !important; bottom: 10px !important; padding: 8px 12px !important; font-size: 9px !important; }
+
   /* But keep the writing-list rows as date-over-title (already 1 col now) with tighter gap */
   [style*="grid-template-columns: 140px"] { gap: 4px !important; }
 
