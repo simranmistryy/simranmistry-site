@@ -35,12 +35,14 @@ all-time highlight cards, and "Top posts" captions come from native app analytic
 by hand in `content.html`.
 
 ## Travel log
-All travel content lives in `travel/data.js`: one entry per country, each with `maps` (one Google Maps
-list per city, or one for the whole country) and `trips` (every visit, newest first, each with its own
-write-up and photo dump). Photos go in `travel/photos/<country>/`.
-To add a country: add its block to `data.js` and copy `travel/germany.html` to `travel/<slug>.html`,
-changing `data-country`. Map previews are view-only (Leaflet + Esri tiles); pins are `lat`/`lng` per
-saved place and clicking the card opens the real Google Maps list.
+One page per country (`travel/<country>.html`), one chapter per city. `travel/data.js` holds what you
+write: per city, `photos` (mixed into the top carousel), `letter` (your letter to the city), `trips`
+(when / days / season / stay / notes) and `map.url` (the shared Google Maps list).
+The places live in `travel/guides/<city>.js`: categories of `{ name, area, note, addr, lat, lng }`,
+plus `star: true` for the carousel and, optionally, `mine: true/false` to split "been" from "next time".
+Photos go in `travel/photos/<country>/`. To add a country: add its block to `data.js`, add a guide
+file, and copy `travel/germany.html` to `travel/<slug>.html` (change `data-country` and the guide
+script lines). Map previews are view-only (Leaflet + Esri tiles); clicking opens the Google Maps list.
 
 ## Deploy
 Hosted on Netlify, connected to this repo — every push auto-deploys. Custom domain: simranmistry.com.

@@ -271,21 +271,26 @@ html{scroll-behavior:smooth}
       </div>
       <a href="https://open.spotify.com" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: var(--label-size-sm); letter-spacing: var(--label-tracking); text-transform: uppercase; color: var(--burgundy); text-decoration: none; background: rgba(255,255,255,0.55); backdrop-filter: blur(32px) saturate(1.9); -webkit-backdrop-filter: blur(32px) saturate(1.9); border: 1px solid rgba(255,255,255,0.8); border-radius: 999px; padding: 12px 22px; box-shadow: 0 12px 30px rgba(110,20,35,0.12), inset 0 1px 0 rgba(255,255,255,0.9); transition: transform 0.4s cubic-bezier(0.22,1,0.36,1), box-shadow 0.4s ease, background 0.3s ease" style-hover="transform: scale(1.04); background: rgba(255,255,255,0.85); box-shadow: 0 20px 44px rgba(110,20,35,0.2), inset 0 1px 0 rgba(255,255,255,1)">Follow on Spotify →</a>
     </div>
-    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 56px">
-      <sc-for list="{{ playlists }}" as="pl" hint-placeholder-count="3">
-        <div style="{{ pl.wrapStyle }}">
-          <a href="https://open.spotify.com" target="_blank" rel="noopener" style="display: block; text-decoration: none">
-            <div style="position: relative; aspect-ratio: 1; background: var(--blush-100); border-radius: 24px; overflow: hidden; transition: transform 0.45s cubic-bezier(0.22,1,0.36,1), box-shadow 0.45s ease" style-hover="transform: scale(1.03); box-shadow: 0 28px 64px rgba(110,20,35,0.22)">
-              <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="{{ pl.slotId }}" shape="rect" placeholder="Playlist cover" style="position: absolute; inset: 0; width: 100%; height: 100%" hint-size="100%,100%"></x-import>
-              <div style="position: absolute; top: 16px; left: 16px; font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--burgundy); background: rgba(255,250,250,0.6); backdrop-filter: blur(28px) saturate(1.9); -webkit-backdrop-filter: blur(28px) saturate(1.9); border: 1px solid rgba(255,255,255,0.8); border-radius: 999px; padding: 8px 14px; box-shadow: 0 8px 20px rgba(110,20,35,0.1), inset 0 1px 0 rgba(255,255,255,0.9); pointer-events: none">Playlist</div>
+    <div style="margin-top: 56px; overflow: hidden; padding: 8px; margin-left: -8px; margin-right: -8px">
+      <div style="{{ plTrackStyle }}">
+        <sc-for list="{{ playlists }}" as="pl" hint-placeholder-count="1">
+          <div style="{{ plSlideStyle }}">
+            <div style="background: rgba(255,255,255,0.45); backdrop-filter: blur(32px) saturate(1.9); -webkit-backdrop-filter: blur(32px) saturate(1.9); border: 1px solid rgba(255,255,255,0.8); border-radius: 24px; padding: 12px; box-shadow: 0 20px 50px rgba(110,20,35,0.12), inset 0 1px 0 rgba(255,255,255,0.9)">
+              <iframe title="{{ pl.frameTitle }}" src="{{ pl.embed }}" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen="" style="display: block; width: 100%; height: 352px; border: 0; border-radius: 14px"></iframe>
             </div>
             <div style="font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: var(--text-title); line-height: 1.2; color: var(--burgundy); margin-top: 20px">{{ pl.title }}</div>
             <div style="font-family: var(--font-mono); font-size: var(--label-size); color: var(--rose); margin-top: 10px">{{ pl.desc }}</div>
-          </a>
-        </div>
-      </sc-for>
+          </div>
+        </sc-for>
+      </div>
     </div>
-    <button onClick="{{ shufflePlaylists }}" style="font-family: var(--font-mono); font-size: var(--label-size-sm); letter-spacing: var(--label-tracking); text-transform: uppercase; color: var(--rose); background: none; border: none; padding: 0; cursor: pointer; margin-top: 32px; transition: color 0.3s ease" style-hover="color: var(--burgundy)">↻ Shuffle the set — {{ playlistCount }} in rotation</button>
+    <sc-if value="{{ plHasNav }}" hint-placeholder-val="true">
+      <div style="display: flex; align-items: center; gap: 16px; margin-top: 32px">
+        <button aria-label="Previous playlist" onClick="{{ plPrev }}" style="display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 999px; font-size: 18px; color: var(--burgundy); background: rgba(255,255,255,0.55); backdrop-filter: blur(32px) saturate(1.9); -webkit-backdrop-filter: blur(32px) saturate(1.9); border: 1px solid rgba(255,255,255,0.8); box-shadow: 0 12px 30px rgba(110,20,35,0.12), inset 0 1px 0 rgba(255,255,255,0.9); cursor: pointer; transition: transform 0.4s cubic-bezier(0.22,1,0.36,1), background 0.3s ease, opacity 0.3s ease" style-hover="transform: scale(1.06); background: rgba(255,255,255,0.85)">←</button>
+        <button aria-label="Next playlist" onClick="{{ plNext }}" style="display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 999px; font-size: 18px; color: var(--burgundy); background: rgba(255,255,255,0.55); backdrop-filter: blur(32px) saturate(1.9); -webkit-backdrop-filter: blur(32px) saturate(1.9); border: 1px solid rgba(255,255,255,0.8); box-shadow: 0 12px 30px rgba(110,20,35,0.12), inset 0 1px 0 rgba(255,255,255,0.9); cursor: pointer; transition: transform 0.4s cubic-bezier(0.22,1,0.36,1), background 0.3s ease, opacity 0.3s ease" style-hover="transform: scale(1.06); background: rgba(255,255,255,0.85)">→</button>
+        <span style="font-family: var(--font-mono); font-size: var(--label-size-sm); letter-spacing: var(--label-tracking); text-transform: uppercase; color: var(--rose); margin-left: 8px">{{ plCounter }}</span>
+      </div>
+    </sc-if>
   </section>
 
   <!-- 6 · NYC MAP LISTS -->
@@ -356,13 +361,13 @@ html{scroll-behavior:smooth}
       <a href="travel/index.html" style="display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: var(--label-size-sm); letter-spacing: var(--label-tracking); text-transform: uppercase; color: var(--burgundy); text-decoration: none; background: rgba(255,255,255,0.55); backdrop-filter: blur(32px) saturate(1.9); -webkit-backdrop-filter: blur(32px) saturate(1.9); border: 1px solid rgba(255,255,255,0.8); border-radius: 999px; padding: 12px 22px; box-shadow: 0 12px 30px rgba(110,20,35,0.12), inset 0 1px 0 rgba(255,255,255,0.9); transition: transform 0.4s cubic-bezier(0.22,1,0.36,1), box-shadow 0.4s ease, background 0.3s ease" style-hover="transform: scale(1.04); background: rgba(255,255,255,0.85); box-shadow: 0 20px 44px rgba(110,20,35,0.2), inset 0 1px 0 rgba(255,255,255,1)">See the travel log →</a>
     </div>
     <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 56px">
-      <a href="#" style="grid-row: span 2; text-decoration: none">
+      <a href="travel/greece.html#mykonos" style="grid-row: span 2; text-decoration: none">
         <div style="position: relative; aspect-ratio: 3 / 4; background: var(--blush-100); border-radius: 24px; overflow: hidden; transition: transform 0.45s cubic-bezier(0.22,1,0.36,1), box-shadow 0.45s ease" style-hover="transform: scale(1.02); box-shadow: 0 28px 64px rgba(110,20,35,0.22)">
           <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="travel-1" shape="rect" src="assets/imagery/mykonos.jpeg" placeholder="Photo — destination" style="position: absolute; inset: 0; width: 100%; height: 100%" hint-size="100%,100%"></x-import>
           <div style="position: absolute; left: 20px; bottom: 20px; right: 20px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--burgundy); background: rgba(255,250,250,0.6); backdrop-filter: blur(28px) saturate(1.9); -webkit-backdrop-filter: blur(28px) saturate(1.9); border: 1px solid rgba(255,255,255,0.8); border-radius: 999px; padding: 10px 16px; box-shadow: 0 8px 20px rgba(110,20,35,0.1), inset 0 1px 0 rgba(255,255,255,0.9); pointer-events: none"><span>Mykonos</span><span style="color: var(--rose)">'25</span></div>
         </div>
       </a>
-      <a href="#" style="text-decoration: none">
+      <a href="travel/portugal.html#lisbon" style="text-decoration: none">
         <div style="position: relative; aspect-ratio: 1; background: var(--blush-100); border-radius: 24px; overflow: hidden; transition: transform 0.45s cubic-bezier(0.22,1,0.36,1), box-shadow 0.45s ease" style-hover="transform: scale(1.02); box-shadow: 0 28px 64px rgba(110,20,35,0.22)">
           <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="travel-2" shape="rect" src="assets/imagery/mykonos-wine.jpeg" placeholder="Photo — destination" style="position: absolute; inset: 0; width: 100%; height: 100%" hint-size="100%,100%"></x-import>
           <div style="position: absolute; left: 20px; bottom: 20px; right: 20px; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--burgundy); background: rgba(255,250,250,0.6); backdrop-filter: blur(28px) saturate(1.9); -webkit-backdrop-filter: blur(28px) saturate(1.9); border: 1px solid rgba(255,255,255,0.8); border-radius: 999px; padding: 10px 16px; box-shadow: 0 8px 20px rgba(110,20,35,0.1), inset 0 1px 0 rgba(255,255,255,0.9); pointer-events: none"><span>Lisbon</span><span style="color: var(--rose)">'25</span></div>
@@ -406,7 +411,7 @@ html{scroll-behavior:smooth}
   &quot;showNotes&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Notes&quot;}
 }">
 class Component extends DCLogic {
-  state = { scrolled: false, expanded: {}, pIdx: 0 };
+  state = { scrolled: false, expanded: {}, plIdx: 0, narrow: false };
   static CURRENTLY = [
     { label: 'Reading', value: 'A stack of cookbooks and one novel I keep restarting' },
     { label: 'Listening', value: 'Late-night jazz and whatever the dinner playlist becomes' },
@@ -414,17 +419,16 @@ class Component extends DCLogic {
     { label: 'Craving', value: 'A martini and a patio, somewhere with no reservation' },
     { label: 'Next trip', value: 'Undecided — passport\u2019s already by the door' },
   ];
+  // DJ carousel — add a playlist by pasting its Spotify link as a new line.
   static PLAYLISTS = [
-    { slotId: 'pl-1', title: 'sunday reset', desc: 'Slow mornings, coffee, no plans' },
-    { slotId: 'pl-2', title: 'the commute', desc: 'For the train and a clear head' },
-    { slotId: 'pl-3', title: 'dinner party', desc: 'What plays while the table fills up' },
-    { slotId: 'pl-4', title: 'gym hours', desc: 'Loud enough to finish the set' },
-    { slotId: 'pl-5', title: 'rainy day', desc: 'Window seat, something soft' },
-    { slotId: 'pl-6', title: 'throwbacks', desc: 'The ones that never left rotation' },
-    { slotId: 'pl-7', title: 'heads down', desc: 'Focus, notifications off' },
+    { url: 'https://open.spotify.com/playlist/6y1YMVi0VGi5hmZ8sIXc37', title: 'Monday', desc: 'Start-of-week energy' },
   ];
   toggleExp = (id) => this.setState((s) => ({ expanded: { ...s.expanded, [id]: !s.expanded[id] } }));
-  shufflePlaylists = () => this.setState((s) => ({ pIdx: (s.pIdx + 3) % Component.PLAYLISTS.length }));
+  plPerView = () => Math.min(Component.PLAYLISTS.length, this.state.narrow ? 1 : 2);
+  plStep = (d) => this.setState((s) => {
+    const max = Component.PLAYLISTS.length - this.plPerView();
+    return { plIdx: Math.max(0, Math.min(max, s.plIdx + d)) };
+  });
   componentDidMount() {
     this._onScroll = () => {
       const s = window.scrollY > 60;
@@ -432,13 +436,14 @@ class Component extends DCLogic {
     };
     window.addEventListener('scroll', this._onScroll, { passive: true });
     this._onScroll();
-    this._pTimer = setInterval(() => {
-      this.setState((s) => ({ pIdx: (s.pIdx + 1) % Component.PLAYLISTS.length }));
-    }, 9000);
+    this._mq = window.matchMedia('(max-width: 768px)');
+    this._onMq = () => this.setState({ narrow: this._mq.matches, plIdx: 0 });
+    this._mq.addEventListener('change', this._onMq);
+    this._onMq();
   }
   componentWillUnmount() {
     window.removeEventListener('scroll', this._onScroll);
-    clearInterval(this._pTimer);
+    this._mq.removeEventListener('change', this._onMq);
   }
   renderVals() {
     const scrolled = this.state.scrolled;
@@ -454,11 +459,14 @@ class Component extends DCLogic {
       exp[id + 'Exp'] = { display: 'grid', gridTemplateRows: open ? '1fr' : '0fr', transition: 'grid-template-rows 0.55s cubic-bezier(0.22,1,0.36,1)' };
     }
     const total = Component.PLAYLISTS.length;
-    const vis = new Set([0, 1, 2].map((k) => (this.state.pIdx + k) % total));
-    const playlists = Component.PLAYLISTS.map((p, i) => ({
-      ...p,
-      wrapStyle: { display: vis.has(i) ? 'block' : 'none' },
-    }));
+    const perView = this.plPerView();
+    const gap = 24;
+    const playlists = Component.PLAYLISTS.map((p) => {
+      const m = p.url.match(/open\.spotify\.com\/(playlist|album)\/([A-Za-z0-9]+)/);
+      return { ...p, frameTitle: 'Spotify playlist: ' + p.title, embed: m ? 'https://open.spotify.com/embed/' + m[1] + '/' + m[2] + '?utm_source=generator' : '' };
+    });
+    const plIdx = Math.min(this.state.plIdx, Math.max(0, total - perView));
+    const shown = Math.min(total, plIdx + perView);
     const toc = [
       { href: '#events', title: 'I am a Hostess', meta: 'Curated events & hosting' },
       { href: '#creative', title: 'I am a Creative', meta: 'Shoots, series & experiments' },
@@ -476,8 +484,12 @@ class Component extends DCLogic {
       currently: Component.CURRENTLY,
       tocItems,
       playlists,
-      playlistCount: total,
-      shufflePlaylists: this.shufflePlaylists,
+      plTrackStyle: { display: 'flex', gap: gap + 'px', transform: 'translateX(calc(' + (-plIdx) + ' * (100% + ' + gap + 'px) / ' + perView + '))', transition: 'transform 0.7s cubic-bezier(0.22,1,0.36,1)' },
+      plSlideStyle: { flex: '0 0 calc((100% - ' + gap * (perView - 1) + 'px) / ' + perView + ')', minWidth: 0 },
+      plHasNav: total > perView,
+      plCounter: String(shown).padStart(2, '0') + ' / ' + String(total).padStart(2, '0'),
+      plPrev: () => this.plStep(-1),
+      plNext: () => this.plStep(1),
       showUpcomingEvents: this.props.showUpcomingEvents ?? true,
       showNotes: this.props.showNotes ?? true,
       navPillStyle: {
